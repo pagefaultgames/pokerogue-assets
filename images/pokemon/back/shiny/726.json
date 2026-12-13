@@ -4,8 +4,8 @@
 			"image": "726.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 64,
-				"h": 64
+				"w": 50,
+				"h": 51
 			},
 			"scale": 1,
 			"frames": [
@@ -14,20 +14,20 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 64,
-						"h": 56
+						"w": 50,
+						"h": 51
 					},
 					"spriteSourceSize": {
 						"x": 0,
 						"y": 0,
-						"w": 64,
-						"h": 56
+						"w": 50,
+						"h": 51
 					},
 					"frame": {
 						"x": 0,
 						"y": 0,
-						"w": 64,
-						"h": 56
+						"w": 50,
+						"h": 51
 					}
 				}
 			]
@@ -36,6 +36,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:411a2a831ee0b5125a91475873928ebb:3824838595671ffb819138b04865ca05:a669b5fe16c606158fd522153aa089e5$"
+		"smartupdate": "$TexturePacker:SmartUpdate:b5d2c321211081a5322a7fa94670523b:9021d84defc57e3660c522558670f63e:a669b5fe16c606158fd522153aa089e5$"
 	}
 }
