@@ -4,7 +4,7 @@
 			"image": "884-gigantamax.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 96,
+				"w": 81,
 				"h": 96
 			},
 			"scale": 1,
@@ -14,11 +14,11 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 96,
+						"w": 81,
 						"h": 96
 					},
 					"spriteSourceSize": {
-						"x": 7,
+						"x": 0,
 						"y": 0,
 						"w": 81,
 						"h": 96
