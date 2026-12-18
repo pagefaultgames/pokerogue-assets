@@ -4,8 +4,8 @@
 			"image": "928.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 32,
-				"h": 32
+				"w": 19,
+				"h": 30
 			},
 			"scale": 0.333,
 			"frames": [
@@ -14,20 +14,20 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 96,
-						"h": 96
+						"w": 19,
+						"h": 30
 					},
 					"spriteSourceSize": {
-						"x": 35,
-						"y": 32,
-						"w": 26,
-						"h": 32
+						"x": 0,
+						"y": 0,
+						"w": 19,
+						"h": 30
 					},
 					"frame": {
 						"x": 0,
 						"y": 0,
-						"w": 26,
-						"h": 32
+						"w": 19,
+						"h": 30
 					}
 				}
 			]

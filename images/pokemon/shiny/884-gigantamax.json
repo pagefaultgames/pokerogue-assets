@@ -4,8 +4,8 @@
 			"image": "884-gigantamax.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 96,
-				"h": 96
+				"w": 82,
+				"h": 98
 			},
 			"scale": 1,
 			"frames": [
@@ -14,20 +14,20 @@
 					"rotated": false,
 					"trimmed": false,
 					"sourceSize": {
-						"w": 96,
-						"h": 96
+						"w": 82,
+						"h": 98
 					},
 					"spriteSourceSize": {
 						"x": 7,
 						"y": 0,
 						"w": 82,
-						"h": 96
+						"h": 98
 					},
 					"frame": {
 						"x": 0,
 						"y": 0,
 						"w": 82,
-						"h": 96
+						"h": 98
 					}
 				}
 			]
@@ -36,6 +36,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:23dc63d493c893fcadb81ab4283ea515:309a5d21728f6e451dd2f778e6827d3c:12bfe49d8b89657c5b220bdef8a17f44$"
+		"smartupdate": "$TexturePacker:SmartUpdate:568559e6c927e2ff5ca9f7d0c02c489d:2ec7db9caef655a20da906bb5a675bd6:12bfe49d8b89657c5b220bdef8a17f44$"
 	}
 }
