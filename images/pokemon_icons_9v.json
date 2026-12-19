@@ -3741,7 +3741,7 @@
 						"h": 30
 					},
 					"frame": {
-						"x": 360,
+						"x": 320,
 						"y": 390,
 						"w": 40,
 						"h": 30
@@ -3762,7 +3762,7 @@
 						"h": 30
 					},
 					"frame": {
-						"x": 320,
+						"x": 360,
 						"y": 390,
 						"w": 40,
 						"h": 30
@@ -4488,6 +4488,6 @@
 	"meta": {
 		"app": "https://www.codeandweb.com/texturepacker",
 		"version": "3.0",
-		"smartupdate": "$TexturePacker:SmartUpdate:86f66b7c3b12326ef7474ebc81cd933c:f14dcab83b043a431972fe596fa29659:3ec5c0bc286c296cfb7fa30a8b06f3da$"
+		"smartupdate": "$TexturePacker:SmartUpdate:86f66b7c3b12326ef7474ebc81cd933c:14987b7342a83c350f98afd8291c1cc4:3ec5c0bc286c296cfb7fa30a8b06f3da$"
 	}
 }
