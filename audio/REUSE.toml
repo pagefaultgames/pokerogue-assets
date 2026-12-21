@@ -117,7 +117,6 @@ path = [
     "bgm/battle_unova_gym.mp3",
     "bgm/battle_wild.mp3",
     "bgm/battle_wild_strong.mp3",
-    "bgm/beach.mp3",
     "bgm/dojo.mp3",
     "bgm/encounter_ace_trainer.mp3",
     "bgm/encounter_backpacker.mp3",
@@ -192,6 +191,7 @@ SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 path = [
     "bgm/battle_rival_3_afd.mp3",
     "bgm/battle_trainer_afd.mp3",
+    "bgm/beach.mp3",
     "bgm/forest.mp3",
     "bgm/fairy_cave.mp3",
     "bgm/sea.mp3",
@@ -220,6 +220,7 @@ SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
 [[annotations]] # MattCello
 path = [
+    "bgm/beach.mp3",
     "bgm/construction_site.mp3",
     "bgm/island.mp3",
 ]
@@ -228,6 +229,7 @@ SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
 [[annotations]] # Veilure
 path = [
+    "bgm/beach.mp3",
     "bgm/underground_well.mp3",
     "bgm/halloween_title.mp3",
 ]
