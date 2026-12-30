@@ -4,8 +4,8 @@
 			"image": "pbinfo_stat_zh-Hant.png",
 			"format": "RGBA8888",
 			"size": {
-				"w": 120,
-				"h": 7
+				"w": 137,
+				"h": 17
 			},
 			"scale": 1,
 			"frames": [
@@ -14,20 +14,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 19,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 19,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
 						"x": 0,
 						"y": 0,
-						"w": 19,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -35,20 +35,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 19,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 19,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
-						"x": 19,
+						"x": 17,
 						"y": 0,
-						"w": 19,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -56,20 +56,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 17,
-						"h": 8
+						"w": 13,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 17,
-						"h": 7
-					},
-					"frame": {
-						"x": 38,
 						"y": 0,
 						"w": 17,
-						"h": 7
+						"h": 9
+					},
+					"frame": {
+						"x": 34,
+						"y": 0,
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -77,20 +77,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 13,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 13,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
-						"x": 55,
+						"x": 51,
 						"y": 0,
-						"w": 13,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -98,20 +98,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 13,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 13,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
 						"x": 68,
 						"y": 0,
-						"w": 13,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -119,20 +119,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 13,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 13,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
-						"x": 81,
+						"x": 85,
 						"y": 0,
-						"w": 13,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -140,20 +140,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 13,
-						"h": 8
+						"w": 17,
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 13,
-						"h": 7
+						"y": 0,
+						"w": 17,
+						"h": 9
 					},
 					"frame": {
-						"x": 94,
+						"x": 102,
 						"y": 0,
-						"w": 13,
-						"h": 7
+						"w": 17,
+						"h": 9
 					}
 				},
 				{
@@ -161,20 +161,20 @@
 					"rotated": false,
 					"trimmed": true,
 					"sourceSize": {
-						"w": 13,
-						"h": 8
+						"w": 9,
+						"h": 17
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 13,
-						"h": 7
+						"y": -4,
+						"w": 9,
+						"h": 17
 					},
 					"frame": {
-						"x": 107,
+						"x": 119,
 						"y": 0,
-						"w": 13,
-						"h": 7
+						"w": 9,
+						"h": 17
 					}
 				},
         {
@@ -183,19 +183,19 @@
 					"trimmed": true,
 					"sourceSize": {
 						"w": 9,
-						"h": 8
+						"h": 9
 					},
 					"spriteSourceSize": {
 						"x": 0,
-						"y": 1,
-						"w": 9,
-						"h": 7
-					},
-					"frame": {
-						"x": 120,
 						"y": 0,
 						"w": 9,
-						"h": 7
+						"h": 9
+					},
+					"frame": {
+						"x": 128,
+						"y": 0,
+						"w": 9,
+						"h": 9
 					}
 				}
 			]
